@@ -1,5 +1,5 @@
 #include <iostream>
 int main() {
-    std::cout << "BRUH" << std::endl;
+    std::cout << "BRUH!" << std::endl;
     return 0;
 }
